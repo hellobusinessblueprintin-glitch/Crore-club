@@ -77,6 +77,15 @@ const slugMain = f => `${f.id}-box-office-collection/`;
 const slugDay = (f, n) => `${f.id}-box-office-collection-day-${n}/`;
 const slugBudget = f => `${f.id}-budget-hit-or-flop/`;
 const slugOtt = f => `${f.id}-ott-release-date/`;
+const slugAdv = f => `${f.id}-advance-booking/`;
+const UPCOMING = (DATA.upcoming || []).map(f => ({ ...f, abook: [...(f.abook || [])].sort((a, b) => (a.t < b.t ? -1 : 1)) }));
+const lastAb = f => (f.abook && f.abook.length ? f.abook[f.abook.length - 1] : null);
+const blockPct = a => (a && a.gross && a.clean != null ? Math.max(0, Math.round((a.gross - a.clean) / a.gross * 100)) : null);
+const fmtT = t => { const [d, hm] = String(t).split('T'); const [h, m] = (hm || '00:00').split(':').map(Number); return `${fmtD(pd(d))}, ${((h + 11) % 12) + 1}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'} IST`; };
+const num = v => (+v || 0).toLocaleString('en-IN');
+const TODAY = pd(UPDATED);
+const daysTo = f => Math.round((pd(f.release) - TODAY) / 864e5);
+const whenTxt = f => { const n = daysTo(f); return n <= 0 ? 'Released' : n === 1 ? 'Releases tomorrow' : `Releases in ${n} days`; };
 
 // ---------- page shell ----------
 const pages = [];
@@ -92,7 +101,7 @@ function page({ p, title, desc, body, schema = [], crumbs = [] }) {
 <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${u('assets/style.css')}">${ld}</head><body>
 <header class="top"><div class="wrap"><a class="logo" href="${u('')}"><span class="coin">₹</span>${NAME}</a>
-<nav><a href="${u('')}">Today</a><a href="${u('films/')}">Films</a><a href="${u('compare/')}">Compare</a><a href="${u('records/')}">Records</a></nav></div></header>
+<nav><a href="${u('')}">Today</a><a href="${u('upcoming/')}">Upcoming</a><a href="${u('films/')}">Films</a><a href="${u('compare/')}">Compare</a><a href="${u('records/')}">Records</a></nav></div></header>
 ${crumbs.length ? `<nav class="crumbs wrap" aria-label="Breadcrumb"><a href="${u('')}">Home</a>${crumbs.map(c => ` › <a href="${u(c.p)}">${esc(c.name)}</a>`).join('')}</nav>` : ''}
 <main>${body}</main>
 <footer class="foot"><div class="wrap"><p>India net is collection after GST, India gross includes it. All figures are trade estimates in ₹ crore unless a producer has confirmed them, and can be revised. Budgets are reported figures. Verdicts use the ${NAME} scale (see <a href="${u('methodology/')}">how we calculate</a>).</p>
@@ -151,7 +160,7 @@ const sources = f => (f.sources || []).length ? `<p class="sm src">Sources: ${(f
 const faqLd = qa => ({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: qa.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 const faqHtml = qa => `<section class="box faq"><h2 class="h3">Quick answers</h2>${qa.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>`;
 const movieLd = f => ({ '@context': 'https://schema.org', '@type': 'Movie', name: f.title, inLanguage: f.lang, datePublished: f.release, url: abs(slugMain(f)) });
-const relLinks = x => `<nav class="rel box"><b>More on ${esc(x.f.title)}:</b> <a href="${u(slugMain(x.f))}">Box office collection</a> · <a href="${u(slugBudget(x.f))}">Budget, hit or flop</a>${x.f.ott ? ` · <a href="${u(slugOtt(x.f))}">OTT release date</a>` : ''} · <a href="${u('compare/?f=' + x.f.id)}">Compare</a></nav>`;
+const relLinks = x => `<nav class="rel box"><b>More on ${esc(x.f.title)}:</b> <a href="${u(slugMain(x.f))}">Box office collection</a>${x.f.abook && x.f.abook.length ? ` · <a href="${u(slugAdv(x.f))}">Advance booking</a>` : ''} · <a href="${u(slugBudget(x.f))}">Budget, hit or flop</a>${x.f.ott ? ` · <a href="${u(slugOtt(x.f))}">OTT release date</a>` : ''} · <a href="${u('compare/?f=' + x.f.id)}">Compare</a></nav>`;
 
 // ---------- film pages ----------
 for (const x of films) {
@@ -238,6 +247,63 @@ ${relLinks(x)}${faqHtml(qa3)}${sources(f)}</div></section>`
   }
 }
 
+
+// ---------- advance booking ----------
+function abBox(f, final) {
+  const a = lastAb(f); if (!a) return '';
+  const bp = blockPct(a);
+  return `<div class="stats"><div class="box stat"><span>${final ? 'Final advance' : 'Advance gross'}</span><b>${esc(cr(a.gross))}</b></div><div class="box stat"><span>Without block seats</span><b>${a.clean != null ? esc(cr(a.clean)) : '—'}</b></div><div class="box stat"><span>Tickets booked</span><b>${esc(num(a.tickets))}</b></div><div class="box stat"><span>Shows · cities</span><b>${esc(num(a.shows))}</b><span>${a.cities ? esc(a.cities) + '+ cities' : ''}</span></div></div>
+${bp != null ? `<div class="box"><div class="row"><b>Organic vs block bookings</b><span class="sm mute">as of ${esc(fmtT(a.t))}</span></div><div class="split" role="img" aria-label="${100 - bp}% organic, ${bp}% block seats"><i style="width:${100 - bp}%"></i></div><p class="sm" style="margin:8px 0 0"><b>${100 - bp}%</b> from regular ticket sales · <b>${bp}%</b> from block seats (seats held in bulk, which may not all be sold to the public). Source: Sacnilk's published split.</p></div>` : ''}`;
+}
+function abTrend(f) {
+  const s = f.abook || []; if (s.length < 2) return '';
+  const W = 800, H = 260, pl = 10, pb = 30, pt = 30, mx = Math.max(...s.map(a => a.gross)) || 1;
+  const X = i => pl + i / (s.length - 1) * (W - pl * 2 - 60) + 30, Y = v => H - pb - v / mx * (H - pt - pb);
+  const pts = s.map((a, i) => `${X(i).toFixed(1)},${Y(a.gross).toFixed(1)}`).join(' ');
+  return `<figure class="chart box"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Advance booking growth"><polyline points="${pts}" fill="none" stroke="#ff4d6d" stroke-width="5" stroke-linejoin="round"/>${s.map((a, i) => `<circle cx="${X(i).toFixed(1)}" cy="${Y(a.gross).toFixed(1)}" r="7" fill="#ffc81e" stroke="#1a0a0e" stroke-width="2.5"/>${i === s.length - 1 || i === 0 ? `<text x="${X(i).toFixed(1)}" y="${(Y(a.gross) - 14).toFixed(1)}" text-anchor="middle" class="cl">${esc(cr(a.gross))}</text>` : ''}`).join('')}</svg><figcaption class="sm mute">Advance gross over time, ₹ crore</figcaption></figure>`;
+}
+function abTable(f) {
+  const s = [...(f.abook || [])].reverse(); if (!s.length) return '';
+  return `<div class="box scroll"><table class="dt"><thead><tr><th>Updated</th><th class="n">Gross</th><th class="n">Without block</th><th class="n">Tickets</th><th class="n">Shows</th></tr></thead><tbody>${s.map(a => `<tr><td>${esc(fmtT(a.t))}</td><td class="n"><b>${esc(cr(a.gross))}</b></td><td class="n">${a.clean != null ? esc(cr(a.clean)) : '—'}</td><td class="n">${esc(num(a.tickets))}</td><td class="n">${esc(num(a.shows))}</td></tr>`).join('')}</tbody></table></div>`;
+}
+const advSubjects = [...UPCOMING.map(f => ({ f, released: false })), ...films.filter(x => x.f.abook && x.f.abook.length).map(x => ({ f: x.f, released: true }))];
+for (const { f, released } of advSubjects) {
+  const a = lastAb(f);
+  const ans = a ? `${f.title} has sold ${cr(a.gross)} gross in advance bookings${a.clean != null ? ` (${cr(a.clean)} without block seats)` : ''} from ${num(a.tickets)} tickets across ${num(a.shows)} shows, as of ${fmtT(a.t)}.` : `Advance booking for ${f.title} hasn't opened yet. This page updates once it does.`;
+  const qa = [[`What is ${f.title}'s advance booking collection?`, ans], [`When does ${f.title} release?`, `${f.title} ${released ? 'released' : 'releases'} in theatres on ${fmtLong(pd(f.release))}${f.lang ? ' in ' + f.lang : ''}.`]];
+  page({
+    p: slugAdv(f), crumbs: [{ name: 'Upcoming', p: 'upcoming/' }, { name: `${f.title} advance booking`, p: slugAdv(f) }],
+    title: `${f.title} Advance Booking${a ? ': ' + cr(a.gross) + (released ? ' (Final)' : ' Sold') : ''} | Release ${fmtD(pd(f.release))}`,
+    desc: `${f.title} advance booking report: ${ans} Releases ${fmtLong(pd(f.release))}.`,
+    schema: [{ '@context': 'https://schema.org', '@type': 'Movie', name: f.title, inLanguage: f.lang, datePublished: f.release, url: abs(slugAdv(f)) }, faqLd(qa)],
+    body: `<section class="band fh"><div class="wrap"><span class="tier" style="background:#fff">🎟 ${esc(released ? 'Released ' + fmtD(pd(f.release)) : whenTxt(f) + ' · ' + fmtD(pd(f.release)))}</span>
+<h1>${esc(f.title)} advance booking</h1><p class="answer">${esc(ans)}</p><p class="meta">${esc(f.lang)}${f.lang ? ' · ' : ''}Release ${esc(fmtLong(pd(f.release)))}${+f.budget ? ' · Budget ' + esc(cr(f.budget)) : ''}</p>
+${abBox(f, released)}</div></section>
+<section class="band"><div class="wrap">${abTrend(f)}${abTable(f)}
+${released ? `<nav class="rel box"><b>Now in theatres:</b> <a href="${u(slugMain(f))}">${esc(f.title)} box office collection</a></nav>` : ''}${faqHtml(qa)}${sources(f)}</div></section>`
+  });
+}
+function upCard(f) {
+  const a = lastAb(f);
+  return `<a class="box pcard" href="${u(slugAdv(f))}"><div class="row"><span class="tier" style="background:#ffc81e">🎟 ${esc(whenTxt(f))}</span><span class="sm mute">${esc(f.lang)}</span></div><h3>${esc(f.title)}</h3>
+<div class="row"><span class="total">${a ? esc(cr(a.gross)) : '—'}</span><span class="sm mute">${a ? 'advance · ' + esc(num(a.tickets)) + ' tickets' : 'bookings not open yet'}</span></div><p class="next">Releases ${esc(fmtLong(pd(f.release)))}</p></a>`;
+}
+{
+  const ups = UPCOMING.filter(f => daysTo(f) > 0).sort((a, b) => pd(a.release) - pd(b.release) || ((lastAb(b) || {}).gross || 0) - ((lastAb(a) || {}).gross || 0));
+  const groups = {}; ups.forEach(f => (groups[f.release] = groups[f.release] || []).push(f));
+  const ranked = ups.filter(lastAb).sort((a, b) => lastAb(b).gross - lastAb(a).gross);
+  const mx = Math.max(...ranked.map(f => lastAb(f).gross), 0.01);
+  const lanes = ranked.slice(0, 8).map((f, i) => `<a class="lane" href="${u(slugAdv(f))}"><span class="rank">${i + 1}</span><b>${esc(f.title)}</b><span class="track"><i style="width:${Math.max(3, lastAb(f).gross / mx * 92).toFixed(1)}%"></i></span><span class="v">${esc(cr(lastAb(f).gross))}<small>${esc(fmtD(pd(f.release)))}</small></span></a>`).join('');
+  page({
+    p: 'upcoming/', crumbs: [{ name: 'Upcoming', p: 'upcoming/' }],
+    title: `Upcoming Movies & Advance Booking Live | ${NAME}`,
+    desc: `Upcoming Indian and Hollywood releases with release dates and live advance booking: gross, tickets sold, shows and block-seat share. Updated several times a day.`,
+    body: `<section class="band hero"><div class="wrap"><h1>Upcoming releases &amp; advance booking</h1><p class="lead">Release calendar and pre-sales for films opening soon. Advance figures are updated several times a day.</p>
+<div class="race"><div class="rhead"><span>🎟 Advance booking race</span><span>Gross so far</span></div>${lanes || '<p>No bookings open yet.</p>'}</div></div></section>
+<section class="band">${Object.entries(groups).map(([d, fs]) => `<div class="wrap" style="margin-bottom:28px"><h2>${esc(fmtLong(pd(d)))}</h2><div class="cards">${fs.map(upCard).join('')}</div></div>`).join('') || '<div class="wrap"><p>No upcoming releases listed yet.</p></div>'}</section>`
+  });
+}
+
 // ---------- home ----------
 {
   const live = films.filter(x => x.last);
@@ -252,6 +318,7 @@ ${relLinks(x)}${faqHtml(qa3)}${sources(f)}</div></section>`
     body: `<section class="band hero"><div class="wrap"><h1>Box office collection today</h1>
 <p class="lead">Every Indian film in theatres, updated daily. India net figures for ${esc(fmtLong(latest))}.</p>
 <div class="race"><div class="rhead"><span>🏎 Today's race · ${esc(fmtD(latest))}</span><span>India net</span></div>${lanes || '<p>No figures yet.</p>'}</div></div></section>
+${(() => { const soon = UPCOMING.filter(f => daysTo(f) > 0).sort((a, b) => pd(a.release) - pd(b.release) || ((lastAb(b) || {}).gross || 0) - ((lastAb(a) || {}).gross || 0)).slice(0, 6); return soon.length ? `<section class="band"><div class="wrap"><h2>🎟 Releasing soon</h2><div class="cards">${soon.map(upCard).join('')}</div><p style="margin-top:18px"><a class="btn" href="${u('upcoming/')}">All upcoming &amp; advance booking →</a></p></div></section>` : ''; })()}
 <section class="band"><div class="wrap"><h2>🏆 Leaderboard</h2><div class="cards">${[...films].sort((a, b) => b.net - a.net).map(card).join('')}</div>
 <p style="margin-top:22px"><a class="btn" href="${u('compare/')}">Compare films head to head →</a> <a class="btn ghost" href="${u('records/')}">Records &amp; clubs →</a></p></div></section>`
   });
