@@ -319,6 +319,222 @@
    ]
   },
   {
+   "id": "ganesh-dust-to-stardust",
+   "title": "Ganesh: Dust to Stardust",
+   "lang": "Hindi",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.488,
+     "clean": 0.1887,
+     "tickets": 16549,
+     "shows": 1881,
+     "cities": 101
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "amba",
+   "title": "Amba",
+   "lang": "Gujarati",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.2253,
+     "clean": 0.0891,
+     "tickets": 10076,
+     "shows": 1329,
+     "cities": 29
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "arivu",
+   "title": "Arivu",
+   "lang": "Tamil, Telugu",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.1912,
+     "clean": 0.0858,
+     "tickets": 13528,
+     "shows": 538,
+     "cities": 35
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "club-kid",
+   "title": "Club Kid",
+   "lang": "English",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.1765,
+     "clean": 0.0315,
+     "tickets": 3494,
+     "shows": 233,
+     "cities": 12
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "rayavalasa",
+   "title": "Rayavalasa",
+   "lang": "Telugu",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.154,
+     "clean": 0.0165,
+     "tickets": 12617,
+     "shows": 353,
+     "cities": 27
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "pyaade",
+   "title": "Pyaade",
+   "lang": "Hindi",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.1435,
+     "clean": 0.0541,
+     "tickets": 4593,
+     "shows": 522,
+     "cities": 51
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "bhootham-praytham",
+   "title": "Bhootham Praytham",
+   "lang": "Telugu",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.113,
+     "clean": 0.0157,
+     "tickets": 8983,
+     "shows": 242,
+     "cities": 18
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "mr-mrs-grey",
+   "title": "Mr & Mrs Grey",
+   "lang": "Hindi",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.1076,
+     "clean": 0.0419,
+     "tickets": 3708,
+     "shows": 319,
+     "cities": 40
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
+   "id": "lok-parlok",
+   "title": "Lok Parlok",
+   "lang": "Chhattisgarhi",
+   "release": "2026-12-11",
+   "budget": 0,
+   "budgetNote": "not reported",
+   "abook": [
+    {
+     "t": "2026-12-10T12:00",
+     "gross": 0.1026,
+     "clean": 0.0329,
+     "tickets": 7370,
+     "shows": 576,
+     "cities": 27
+    }
+   ],
+   "sources": [
+    {
+     "name": "Sacnilk advance booking live",
+     "url": "https://www.sacnilk.com/advance-booking-live"
+    }
+   ]
+  },
+  {
    "id": "avengers-doomsday",
    "title": "Avengers: Doomsday",
    "lang": "English",
