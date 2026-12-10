@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const SITE = (process.env.SITE_URL || 'https://hellobusinessblueprintin-glitch.github.io/crore-club').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL || 'https://hellobusinessblueprintin-glitch.github.io/Crore-club').replace(/\/$/, '');
 const BASE = new URL(SITE + '/').pathname; // "/crore-club/" or "/"
 const OUT = 'dist';
 const DATA = JSON.parse(fs.readFileSync('data/movies.json', 'utf8'));
