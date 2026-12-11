@@ -1,607 +1,676 @@
 {
- "updated": "2026-12-10",
- "films": [
-  {
-   "id": "eetha",
-   "title": "Eetha",
-   "lang": "Hindi",
-   "release": "2026-12-04",
-   "budget": 90,
-   "budgetNote": "reported; estimates range ₹85–140 Cr",
-   "pa": 0,
-   "hitX": 1.5,
-   "supX": 2,
-   "blkX": 3,
-   "verdict": "Running",
-   "overseasGross": 7.75,
-   "earlierNet": 0,
-   "earlierGross": 0,
-   "earlierDays": 0,
-   "ott": null,
-   "days": [
+  "updated": "2026-12-11",
+  "films": [
     {
-     "n": 1,
-     "net": 6.0,
-     "gross": 7.2,
-     "shows": 8727,
-     "occ": 16.0
+      "id": "eetha",
+      "title": "Eetha",
+      "lang": "Hindi",
+      "release": "2026-12-04",
+      "budget": 90,
+      "budgetNote": "reported; estimates range ₹85–140 Cr",
+      "pa": 0,
+      "hitX": 1.5,
+      "supX": 2,
+      "blkX": 3,
+      "verdict": "Running",
+      "overseasGross": 7.75,
+      "earlierNet": 0,
+      "earlierGross": 0,
+      "earlierDays": 0,
+      "ott": null,
+      "days": [
+        {
+          "n": 1,
+          "net": 6,
+          "gross": 7.2,
+          "shows": 8727,
+          "occ": 16
+        },
+        {
+          "n": 2,
+          "net": 9.75,
+          "gross": 11.7,
+          "shows": 8788,
+          "occ": 24
+        },
+        {
+          "n": 3,
+          "net": 13,
+          "gross": 15.6,
+          "shows": 8656,
+          "occ": 33
+        },
+        {
+          "n": 4,
+          "net": 6,
+          "gross": 7.08,
+          "shows": 8033,
+          "occ": 20
+        },
+        {
+          "n": 5,
+          "net": 7.25,
+          "gross": 8.55,
+          "shows": 8174,
+          "occ": 32
+        },
+        {
+          "n": 6,
+          "net": 6,
+          "gross": 7.08,
+          "shows": 8172,
+          "occ": 20
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk day-wise report",
+          "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_6"
+        },
+        {
+          "name": "Filmibeat (budget, Rohit Jaiswal)",
+          "url": "https://www.filmibeat.com/bollywood/news/2026/eetha-budget-box-office-target-exclusive-how-much-eetha-should-earn-hit-shraddha-kapoor-randeep-hood-540341.html"
+        }
+      ],
+      "abook": []
     },
     {
-     "n": 2,
-     "net": 9.75,
-     "gross": 11.7,
-     "shows": 8788,
-     "occ": 24.0
+      "id": "ramayana",
+      "title": "Ramayana",
+      "lang": "Hindi + 4 languages",
+      "release": "2026-11-05",
+      "budget": 900,
+      "budgetNote": "Part 1 production cost, reported",
+      "pa": 0,
+      "hitX": 1.5,
+      "supX": 2,
+      "blkX": 3,
+      "verdict": "Running",
+      "overseasGross": 0,
+      "earlierNet": 1054.25,
+      "earlierGross": 1258.85,
+      "earlierDays": 29,
+      "ott": null,
+      "days": [
+        {
+          "n": 30,
+          "net": 3.2,
+          "gross": 3.8,
+          "shows": 3269,
+          "occ": 18.9
+        },
+        {
+          "n": 31,
+          "net": 6.45,
+          "gross": 7.65,
+          "shows": 3449,
+          "occ": 33.3
+        },
+        {
+          "n": 32,
+          "net": 8.55,
+          "gross": 10.15,
+          "shows": 3608,
+          "occ": 44.7
+        },
+        {
+          "n": 33,
+          "net": 2.45,
+          "gross": 2.9,
+          "shows": 3640,
+          "occ": 15.1
+        },
+        {
+          "n": 34,
+          "net": 3.1,
+          "gross": 3.6,
+          "shows": 3661,
+          "occ": 24.9
+        },
+        {
+          "n": 35,
+          "net": 2.2,
+          "gross": 2.63,
+          "shows": 3632,
+          "occ": 14.3
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk day-wise report",
+          "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_35"
+        },
+        {
+          "name": "Bollywood Hungama (budget)",
+          "url": "https://www.bollywoodhungama.com/amp/news/bollywood/real-budget-rs-1600-crores-ranbir-kapoor-yashs-ramayana-becomes-indias-expensive-film"
+        }
+      ],
+      "abook": []
     },
     {
-     "n": 3,
-     "net": 13.0,
-     "gross": 15.6,
-     "shows": 8656,
-     "occ": 33.0
+      "id": "alias-rukmini",
+      "title": "Alias Rukmini",
+      "lang": "Telugu",
+      "release": "2026-12-04",
+      "budget": 50,
+      "budgetNote": "reported",
+      "pa": 0,
+      "hitX": 1.5,
+      "supX": 2,
+      "blkX": 3,
+      "verdict": "Running",
+      "overseasGross": 0,
+      "earlierNet": 0,
+      "earlierGross": 0,
+      "earlierDays": 0,
+      "ott": null,
+      "days": [
+        {
+          "n": 1,
+          "net": 3.1,
+          "gross": 3.55,
+          "shows": 1659,
+          "occ": 25
+        },
+        {
+          "n": 2,
+          "net": 2.35,
+          "gross": 2.75,
+          "shows": 1613,
+          "occ": 29
+        },
+        {
+          "n": 3,
+          "net": 2.5,
+          "gross": 2.92,
+          "shows": 1572,
+          "occ": 32
+        },
+        {
+          "n": 4,
+          "net": 1.25,
+          "gross": 1.45,
+          "shows": 1501,
+          "occ": 21
+        },
+        {
+          "n": 5,
+          "net": 1.2,
+          "gross": 1.39,
+          "shows": 1483,
+          "occ": 22
+        },
+        {
+          "n": 6,
+          "net": 0.78,
+          "gross": 0.92,
+          "shows": 1169,
+          "occ": 19
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk day-wise report",
+          "url": "https://www.sacnilk.com/quicknews/Alias_Rukmini_2026_Box_Office_Collection_Day_6"
+        },
+        {
+          "name": "Wikipedia (budget)",
+          "url": "https://en.wikipedia.org/wiki/Alias_Rukmini"
+        }
+      ],
+      "abook": []
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "idupu-kayitham",
+      "title": "Idupu Kayitham",
+      "lang": "Telugu",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 2.95,
+          "clean": 1.68,
+          "tickets": 244000,
+          "shows": 3705,
+          "cities": 121
+        },
+        {
+          "t": "2026-12-10T23:43",
+          "gross": 3.58,
+          "clean": 2.68,
+          "tickets": 302000,
+          "shows": 5055,
+          "cities": 164
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        },
+        {
+          "name": "Sacnilk overall advance booking report",
+          "url": "https://www.sacnilk.com/quicknews/Idupu_Kayitham_2026_Overall_Advance_Booking_Report"
+        }
+      ]
     },
     {
-     "n": 4,
-     "net": 6.0,
-     "gross": 7.08,
-     "shows": 8033,
-     "occ": 20.0
+      "id": "mr-bhaarath",
+      "title": "Mr Bhaarath",
+      "lang": "Telugu, Tamil",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 1.26,
+          "clean": 0.782,
+          "tickets": 91965,
+          "shows": 2172,
+          "cities": 60
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 5,
-     "net": 7.25,
-     "gross": 8.55,
-     "shows": 8174,
-     "occ": 32.0
+      "id": "pabbar",
+      "title": "Pabbar",
+      "lang": "Kannada",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.5396,
+          "clean": 0.3484,
+          "tickets": 39240,
+          "shows": 768,
+          "cities": 28
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 6,
-     "net": 6.0,
-     "gross": 7.08,
-     "shows": 8172,
-     "occ": 20.0
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk day-wise report",
-     "url": "https://www.sacnilk.com/quicknews/Eetha_2026_Box_Office_Collection_Day_6"
+      "id": "hubballi-hunters",
+      "title": "Hubballi Hunters",
+      "lang": "Kannada",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.3604,
+          "clean": 0.0678,
+          "tickets": 25694,
+          "shows": 435,
+          "cities": 18
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "name": "Filmibeat (budget, Rohit Jaiswal)",
-     "url": "https://www.filmibeat.com/bollywood/news/2026/eetha-budget-box-office-target-exclusive-how-much-eetha-should-earn-hit-shraddha-kapoor-randeep-hood-540341.html"
-    }
-   ],
-   "abook": []
-  },
-  {
-   "id": "ramayana",
-   "title": "Ramayana",
-   "lang": "Hindi + 4 languages",
-   "release": "2026-11-05",
-   "budget": 900,
-   "budgetNote": "Part 1 production cost, reported",
-   "pa": 0,
-   "hitX": 1.5,
-   "supX": 2,
-   "blkX": 3,
-   "verdict": "Running",
-   "overseasGross": 0,
-   "earlierNet": 1054.25,
-   "earlierGross": 1258.85,
-   "earlierDays": 29,
-   "ott": null,
-   "days": [
-    {
-     "n": 30,
-     "net": 3.2,
-     "gross": 3.8,
-     "shows": 3269,
-     "occ": 18.9
+      "id": "ganesh-dust-to-stardust",
+      "title": "Ganesh: Dust to Stardust",
+      "lang": "Hindi",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.488,
+          "clean": 0.1887,
+          "tickets": 16549,
+          "shows": 1881,
+          "cities": 101
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 31,
-     "net": 6.45,
-     "gross": 7.65,
-     "shows": 3449,
-     "occ": 33.3
+      "id": "amba",
+      "title": "Amba",
+      "lang": "Gujarati",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.2253,
+          "clean": 0.0891,
+          "tickets": 10076,
+          "shows": 1329,
+          "cities": 29
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 32,
-     "net": 8.55,
-     "gross": 10.15,
-     "shows": 3608,
-     "occ": 44.7
+      "id": "arivu",
+      "title": "Arivu",
+      "lang": "Tamil, Telugu",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.1912,
+          "clean": 0.0858,
+          "tickets": 13528,
+          "shows": 538,
+          "cities": 35
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 33,
-     "net": 2.45,
-     "gross": 2.9,
-     "shows": 3640,
-     "occ": 15.1
+      "id": "club-kid",
+      "title": "Club Kid",
+      "lang": "English",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.1765,
+          "clean": 0.0315,
+          "tickets": 3494,
+          "shows": 233,
+          "cities": 12
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 34,
-     "net": 3.1,
-     "gross": 3.6,
-     "shows": 3661,
-     "occ": 24.9
+      "id": "rayavalasa",
+      "title": "Rayavalasa",
+      "lang": "Telugu",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.154,
+          "clean": 0.0165,
+          "tickets": 12617,
+          "shows": 353,
+          "cities": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 35,
-     "net": 2.2,
-     "gross": 2.63,
-     "shows": 3632,
-     "occ": 14.3
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk day-wise report",
-     "url": "https://www.sacnilk.com/quicknews/ramayana_part_1_2026_Box_Office_Collection_Day_35"
+      "id": "pyaade",
+      "title": "Pyaade",
+      "lang": "Hindi",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.1435,
+          "clean": 0.0541,
+          "tickets": 4593,
+          "shows": 522,
+          "cities": 51
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "name": "Bollywood Hungama (budget)",
-     "url": "https://www.bollywoodhungama.com/amp/news/bollywood/real-budget-rs-1600-crores-ranbir-kapoor-yashs-ramayana-becomes-indias-expensive-film"
-    }
-   ],
-   "abook": []
-  },
-  {
-   "id": "alias-rukmini",
-   "title": "Alias Rukmini",
-   "lang": "Telugu",
-   "release": "2026-12-04",
-   "budget": 50,
-   "budgetNote": "reported",
-   "pa": 0,
-   "hitX": 1.5,
-   "supX": 2,
-   "blkX": 3,
-   "verdict": "Running",
-   "overseasGross": 0,
-   "earlierNet": 0,
-   "earlierGross": 0,
-   "earlierDays": 0,
-   "ott": null,
-   "days": [
-    {
-     "n": 1,
-     "net": 3.1,
-     "gross": 3.55,
-     "shows": 1659,
-     "occ": 25.0
+      "id": "bhootham-praytham",
+      "title": "Bhootham Praytham",
+      "lang": "Telugu",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.113,
+          "clean": 0.0157,
+          "tickets": 8983,
+          "shows": 242,
+          "cities": 18
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 2,
-     "net": 2.35,
-     "gross": 2.75,
-     "shows": 1613,
-     "occ": 29.0
+      "id": "mr-mrs-grey",
+      "title": "Mr & Mrs Grey",
+      "lang": "Hindi",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.1076,
+          "clean": 0.0419,
+          "tickets": 3708,
+          "shows": 319,
+          "cities": 40
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 3,
-     "net": 2.5,
-     "gross": 2.92,
-     "shows": 1572,
-     "occ": 32.0
+      "id": "lok-parlok",
+      "title": "Lok Parlok",
+      "lang": "Chhattisgarhi",
+      "release": "2026-12-11",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 0.1026,
+          "clean": 0.0329,
+          "tickets": 7370,
+          "shows": 576,
+          "cities": 27
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        }
+      ]
     },
     {
-     "n": 4,
-     "net": 1.25,
-     "gross": 1.45,
-     "shows": 1501,
-     "occ": 21.0
+      "id": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "lang": "English, Hindi, Tamil, Telugu, Malayalam",
+      "release": "2026-12-17",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [
+        {
+          "t": "2026-12-10T12:00",
+          "gross": 154.91,
+          "clean": 136.94,
+          "tickets": 3137000,
+          "shows": 41509,
+          "cities": 294
+        },
+        {
+          "t": "2026-12-10T19:50",
+          "gross": 154.92,
+          "clean": 136.96,
+          "tickets": 3138000,
+          "shows": 41520,
+          "cities": 434
+        }
+      ],
+      "sources": [
+        {
+          "name": "Sacnilk advance booking live",
+          "url": "https://www.sacnilk.com/advance-booking-live"
+        },
+        {
+          "name": "Sacnilk overall advance booking report",
+          "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Overall_Advance_Booking_Report"
+        }
+      ]
     },
     {
-     "n": 5,
-     "net": 1.2,
-     "gross": 1.39,
-     "shows": 1483,
-     "occ": 22.0
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "lang": "English",
+      "release": "2026-12-18",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "Esquire India: December 2026 releases",
+          "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/new-theatrical-releases-in-december-2026-eetha-king-avengers-doomsday-dune-part-three-and-more"
+        }
+      ]
     },
     {
-     "n": 6,
-     "net": 0.78,
-     "gross": 0.92,
-     "shows": 1169,
-     "occ": 19.0
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk day-wise report",
-     "url": "https://www.sacnilk.com/quicknews/Alias_Rukmini_2026_Box_Office_Collection_Day_6"
+      "id": "king",
+      "title": "King",
+      "lang": "Hindi",
+      "release": "2026-12-24",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "Filmibeat December 2026 releases",
+          "url": "https://www.filmibeat.com/bollywood/movies/december-2026.html"
+        }
+      ]
     },
     {
-     "name": "Wikipedia (budget)",
-     "url": "https://en.wikipedia.org/wiki/Alias_Rukmini"
-    }
-   ],
-   "abook": []
-  }
- ],
- "upcoming": [
-  {
-   "id": "idupu-kayitham",
-   "title": "Idupu Kayitham",
-   "lang": "Telugu",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
+      "id": "dada",
+      "title": "Dada",
+      "lang": "Telugu",
+      "release": "2026-12-24",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "IIFA: South Indian films in December 2026",
+          "url": "https://www.iifa.com/news/south-cinema/10-south-indian-movies-releasing-in-december-2026-mohanlal-s-athimanoharam-to-nagarjuna-s-king-100/"
+        }
+      ]
+    },
     {
-     "t": "2026-12-10T12:00",
-     "gross": 2.95,
-     "clean": 1.68,
-     "tickets": 244000,
-     "shows": 3705,
-     "cities": 121
-    }
-   ],
-   "sources": [
+      "id": "king-100",
+      "title": "King 100",
+      "lang": "Telugu",
+      "release": "2026-12-24",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "IIFA: South Indian films in December 2026",
+          "url": "https://www.iifa.com/news/south-cinema/10-south-indian-movies-releasing-in-december-2026-mohanlal-s-athimanoharam-to-nagarjuna-s-king-100/"
+        }
+      ]
+    },
     {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "mr-bhaarath",
-   "title": "Mr Bhaarath",
-   "lang": "Telugu, Tamil",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
+      "id": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "lang": "English",
+      "release": "2026-12-25",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "Esquire India: December 2026 releases",
+          "url": "https://www.esquireindia.co.in/entertainment/at-the-movies/new-theatrical-releases-in-december-2026-eetha-king-avengers-doomsday-dune-part-three-and-more"
+        }
+      ]
+    },
     {
-     "t": "2026-12-10T12:00",
-     "gross": 1.26,
-     "clean": 0.782,
-     "tickets": 91965,
-     "shows": 2172,
-     "cities": 60
+      "id": "golmaal-5",
+      "title": "Golmaal 5",
+      "lang": "Hindi",
+      "release": "2027-01-08",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "Business Today: December 2026 exits",
+          "url": "https://www.businesstoday.in/latest/trends/photo/fauzi-ranger-golmaal-5-and-mauja-hi-mauja-exit-december-the-four-big-films-still-releasing-this-month-568785-2026-11-20"
+        }
+      ]
     }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "pabbar",
-   "title": "Pabbar",
-   "lang": "Kannada",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.5396,
-     "clean": 0.3484,
-     "tickets": 39240,
-     "shows": 768,
-     "cities": 28
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "hubballi-hunters",
-   "title": "Hubballi Hunters",
-   "lang": "Kannada",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.3604,
-     "clean": 0.0678,
-     "tickets": 25694,
-     "shows": 435,
-     "cities": 18
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "ganesh-dust-to-stardust",
-   "title": "Ganesh: Dust to Stardust",
-   "lang": "Hindi",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.488,
-     "clean": 0.1887,
-     "tickets": 16549,
-     "shows": 1881,
-     "cities": 101
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "amba",
-   "title": "Amba",
-   "lang": "Gujarati",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.2253,
-     "clean": 0.0891,
-     "tickets": 10076,
-     "shows": 1329,
-     "cities": 29
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "arivu",
-   "title": "Arivu",
-   "lang": "Tamil, Telugu",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.1912,
-     "clean": 0.0858,
-     "tickets": 13528,
-     "shows": 538,
-     "cities": 35
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "club-kid",
-   "title": "Club Kid",
-   "lang": "English",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.1765,
-     "clean": 0.0315,
-     "tickets": 3494,
-     "shows": 233,
-     "cities": 12
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "rayavalasa",
-   "title": "Rayavalasa",
-   "lang": "Telugu",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.154,
-     "clean": 0.0165,
-     "tickets": 12617,
-     "shows": 353,
-     "cities": 27
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "pyaade",
-   "title": "Pyaade",
-   "lang": "Hindi",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.1435,
-     "clean": 0.0541,
-     "tickets": 4593,
-     "shows": 522,
-     "cities": 51
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "bhootham-praytham",
-   "title": "Bhootham Praytham",
-   "lang": "Telugu",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.113,
-     "clean": 0.0157,
-     "tickets": 8983,
-     "shows": 242,
-     "cities": 18
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "mr-mrs-grey",
-   "title": "Mr & Mrs Grey",
-   "lang": "Hindi",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.1076,
-     "clean": 0.0419,
-     "tickets": 3708,
-     "shows": 319,
-     "cities": 40
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "lok-parlok",
-   "title": "Lok Parlok",
-   "lang": "Chhattisgarhi",
-   "release": "2026-12-11",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 0.1026,
-     "clean": 0.0329,
-     "tickets": 7370,
-     "shows": 576,
-     "cities": 27
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "avengers-doomsday",
-   "title": "Avengers: Doomsday",
-   "lang": "English",
-   "release": "2026-12-17",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [
-    {
-     "t": "2026-12-10T12:00",
-     "gross": 154.91,
-     "clean": 136.94,
-     "tickets": 3137000,
-     "shows": 41509,
-     "cities": 294
-    }
-   ],
-   "sources": [
-    {
-     "name": "Sacnilk advance booking live",
-     "url": "https://www.sacnilk.com/advance-booking-live"
-    }
-   ]
-  },
-  {
-   "id": "king",
-   "title": "King",
-   "lang": "Hindi",
-   "release": "2026-12-24",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [],
-   "sources": [
-    {
-     "name": "Filmibeat December 2026 releases",
-     "url": "https://www.filmibeat.com/bollywood/movies/december-2026.html"
-    }
-   ]
-  },
-  {
-   "id": "dada",
-   "title": "Dada",
-   "lang": "Telugu",
-   "release": "2026-12-24",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [],
-   "sources": [
-    {
-     "name": "IIFA: South Indian films in December 2026",
-     "url": "https://www.iifa.com/news/south-cinema/10-south-indian-movies-releasing-in-december-2026-mohanlal-s-athimanoharam-to-nagarjuna-s-king-100/"
-    }
-   ]
-  },
-  {
-   "id": "king-100",
-   "title": "King 100",
-   "lang": "Telugu",
-   "release": "2026-12-24",
-   "budget": 0,
-   "budgetNote": "not reported",
-   "abook": [],
-   "sources": [
-    {
-     "name": "IIFA: South Indian films in December 2026",
-     "url": "https://www.iifa.com/news/south-cinema/10-south-indian-movies-releasing-in-december-2026-mohanlal-s-athimanoharam-to-nagarjuna-s-king-100/"
-    }
-   ]
-  }
- ]
+  ]
 }
