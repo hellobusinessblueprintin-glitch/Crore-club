@@ -245,6 +245,14 @@
           "tickets": 302000,
           "shows": 5055,
           "cities": 164
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.9784,
+          "clean": 0.7286,
+          "tickets": 76758,
+          "shows": 1343,
+          "cities": 163
         }
       ],
       "sources": [
@@ -273,6 +281,14 @@
           "tickets": 91965,
           "shows": 2172,
           "cities": 60
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.6946,
+          "clean": 0.4911,
+          "tickets": 50868,
+          "shows": 1283,
+          "cities": 97
         }
       ],
       "sources": [
@@ -297,6 +313,14 @@
           "tickets": 39240,
           "shows": 768,
           "cities": 28
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.1189,
+          "clean": 0.0773,
+          "tickets": 8891,
+          "shows": 319,
+          "cities": 40
         }
       ],
       "sources": [
@@ -321,6 +345,14 @@
           "tickets": 25694,
           "shows": 435,
           "cities": 18
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.0655,
+          "clean": 0.0402,
+          "tickets": 4560,
+          "shows": 187,
+          "cities": 23
         }
       ],
       "sources": [
@@ -345,6 +377,14 @@
           "tickets": 16549,
           "shows": 1881,
           "cities": 101
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.2716,
+          "clean": 0.1054,
+          "tickets": 10455,
+          "shows": 1154,
+          "cities": 180
         }
       ],
       "sources": [
@@ -369,6 +409,14 @@
           "tickets": 10076,
           "shows": 1329,
           "cities": 29
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.1305,
+          "clean": 0.0683,
+          "tickets": 6054,
+          "shows": 786,
+          "cities": 48
         }
       ],
       "sources": [
@@ -393,6 +441,14 @@
           "tickets": 13528,
           "shows": 538,
           "cities": 35
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.1358,
+          "clean": 0.0948,
+          "tickets": 10671,
+          "shows": 379,
+          "cities": 64
         }
       ],
       "sources": [
@@ -417,6 +473,14 @@
           "tickets": 3494,
           "shows": 233,
           "cities": 12
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.0717,
+          "clean": 0.0186,
+          "tickets": 1556,
+          "shows": 93,
+          "cities": 14
         }
       ],
       "sources": [
@@ -441,6 +505,14 @@
           "tickets": 12617,
           "shows": 353,
           "cities": 27
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.0947,
+          "clean": 0.0649,
+          "tickets": 7942,
+          "shows": 152,
+          "cities": 40
         }
       ],
       "sources": [
@@ -465,6 +537,14 @@
           "tickets": 4593,
           "shows": 522,
           "cities": 51
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.0792,
+          "clean": 0.0278,
+          "tickets": 2815,
+          "shows": 336,
+          "cities": 89
         }
       ],
       "sources": [
@@ -489,6 +569,14 @@
           "tickets": 8983,
           "shows": 242,
           "cities": 18
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.034,
+          "clean": 0.0061,
+          "tickets": 2568,
+          "shows": 100,
+          "cities": 24
         }
       ],
       "sources": [
@@ -513,6 +601,14 @@
           "tickets": 3708,
           "shows": 319,
           "cities": 40
+        },
+        {
+          "t": "2026-12-11T06:00",
+          "gross": 0.0821,
+          "clean": 0.0355,
+          "tickets": 3480,
+          "shows": 281,
+          "cities": 65
         }
       ],
       "sources": [
@@ -569,6 +665,14 @@
           "tickets": 3138000,
           "shows": 41520,
           "cities": 434
+        },
+        {
+          "t": "2026-12-11T13:00",
+          "gross": 167.36,
+          "clean": 148.53,
+          "tickets": 3392000,
+          "shows": 43721,
+          "cities": 304
         }
       ],
       "sources": [
