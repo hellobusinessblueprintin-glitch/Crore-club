@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "films": [
     {
       "id": "eetha",
@@ -673,6 +673,14 @@
           "tickets": 3392000,
           "shows": 43721,
           "cities": 304
+        },
+        {
+          "t": "2026-12-11T19:50",
+          "gross": 167.41,
+          "clean": 148.62,
+          "tickets": 3394000,
+          "shows": 43729,
+          "cities": 468
         }
       ],
       "sources": [
@@ -693,7 +701,16 @@
       "release": "2026-12-18",
       "budget": 0,
       "budgetNote": "not reported",
-      "abook": [],
+      "abook": [
+        {
+          "t": "2026-12-12T06:44",
+          "gross": 2.28,
+          "clean": 2.09,
+          "tickets": 28438,
+          "shows": 262,
+          "cities": 21
+        }
+      ],
       "sources": [
         {
           "name": "Esquire India: December 2026 releases",
