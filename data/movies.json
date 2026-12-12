@@ -681,6 +681,14 @@
           "tickets": 3394000,
           "shows": 43729,
           "cities": 468
+        },
+        {
+          "t": "2026-12-12T14:00",
+          "gross": 176.51,
+          "clean": 156.97,
+          "tickets": 3639000,
+          "shows": 47048,
+          "cities": 331
         }
       ],
       "sources": [
@@ -708,6 +716,14 @@
           "clean": 2.09,
           "tickets": 28438,
           "shows": 262,
+          "cities": 21
+        },
+        {
+          "t": "2026-12-12T14:00",
+          "gross": 2.28,
+          "clean": 2.1,
+          "tickets": 28478,
+          "shows": 263,
           "cities": 21
         }
       ],
