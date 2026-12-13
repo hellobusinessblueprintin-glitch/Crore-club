@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "films": [
     {
       "id": "eetha",
@@ -776,6 +776,21 @@
         {
           "name": "IIFA: South Indian films in December 2026",
           "url": "https://www.iifa.com/news/south-cinema/10-south-indian-movies-releasing-in-december-2026-mohanlal-s-athimanoharam-to-nagarjuna-s-king-100/"
+        }
+      ]
+    },
+    {
+      "id": "moonwalk",
+      "title": "Moonwalk",
+      "lang": "Tamil",
+      "release": "2026-12-24",
+      "budget": 0,
+      "budgetNote": "not reported",
+      "abook": [],
+      "sources": [
+        {
+          "name": "DT Next: Moonwalk to hit screens on December 24",
+          "url": "https://www.dtnext.in/entertainment/cinema/prabhudeva-a-r-rahmans-moonwalk-to-now-hit-screens-on-december-24-this-year"
         }
       ]
     },
